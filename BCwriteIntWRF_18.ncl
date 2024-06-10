@@ -3,7 +3,7 @@ load "$NCARG_ROOT/lib/ncarg/nclscripts/contrib/cd_string.ncl"
 
 begin
   inFold="/blue/dhingmire/CMIP6_WRFIn/"+model+"/"+scenario+"/InputWRF/"
-  deltaFold="/blue/dhingmire/CMIP6_WRFIn/"+model+"/"+scenario+"/histClimatology/delta/"
+  deltaFold="/blue/dhingmire/CMIP6_WRFIn/"+model+"/historical/histClimatology/delta/"
   print("Input Files")  
   oroLSF=inFold+model+"_"+scenario+"_zsfc_"+year+".nc"
   print("open invriant orography and LandSeaMask file")

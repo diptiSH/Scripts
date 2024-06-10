@@ -12,10 +12,10 @@ import sys
 
 #for yr in range(1979,2010):
 model='CESM2'
-scenario='historical'
-varList=['ta','ua','va','hus']
+scenario='ssp370'
+#varList=['ta','ua','va','hus']
 
-for yr in range(2001,2015):
+for yr in range(2041,2053):
     year=str(yr)
 
     cmd=f'conda run -n ncl_stable ncl BCwriteIntWRF.ncl \'year="{year}"\' \'model="{model}"\' \'scenario="{scenario}"\' '  
